@@ -50,7 +50,7 @@ export default function RootLayout({
             <span className="text-xs font-medium text-zinc-200 tracking-wide" style={{
               textShadow: '0 1px 2px rgba(255, 255, 255, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.15)'
             }}>
-              Built on Prettflow
+              Built on Prettiflow
             </span>
             <div className="absolute inset-0 rounded-md bg-gradient-to-b from-white/10 to-transparent pointer-events-none" />
           </a>
